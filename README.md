@@ -1,1 +1,1 @@
-# pastinha-index
+# pastinha
